@@ -1,0 +1,63 @@
+# Testing Results
+
+## Test 1 — PC1 to Default Gateway
+
+Source:
+PC1 — 192.168.10.10
+
+Destination:
+R1 — 192.168.10.1
+
+Expected Result:
+Successful communication
+
+Result:
+PASS
+
+---
+
+## Test 2 — PC2 to Default Gateway
+
+Source:
+PC2 — 192.168.20.10
+
+Destination:
+R1 — 192.168.20.1
+
+Expected Result:
+Successful communication
+
+Result:
+PASS
+
+---
+
+## Test 3 — PC3 to Default Gateway
+
+Source:
+PC3 — 192.168.30.10
+
+Destination:
+R1 — 192.168.30.1
+
+Expected Result:
+Successful communication
+
+Result:
+PASS
+
+---
+
+## Test 4 — Inter-VLAN Communication
+
+Source:
+PC1 — 192.168.10.10
+
+Destination:
+PC2 — 192.168.20.10
+
+Expected Result:
+Successful communication through R1
+
+Result:
+PASS
